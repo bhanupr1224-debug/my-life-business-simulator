@@ -1,13 +1,14 @@
+
 config_version=5
 
 [application]
-config/name="MY LIFE - REAL BUSINESS SIMULATOR"
+config/name="MY WORLD - INDIA"
 run/main_scene="res://scenes/main.tscn"
 
 [display]
 window/size/viewport_width=1280
 window/size/viewport_height=720
-window/handheld/orientation=1
+window/handheld/orientation=4
 
 [rendering]
 renderer/rendering_method="gl_compatibility"
